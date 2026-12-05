@@ -1,1 +1,5 @@
-{ "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }] }
+{
+  "framework": "angular",
+  "outputDirectory": "dist/novastore/browser",
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}
