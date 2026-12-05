@@ -17,7 +17,7 @@ npm start
 npm run build
 ```
 
-La salida queda en `dist/nova-store/browser`.
+La salida queda en `dist/novastore/browser`.
 
 ## Decisiones de diseño
 

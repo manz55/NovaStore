@@ -1,5 +1,5 @@
 {
-  "name": "nova-store",
+  "name": "novastore",
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
