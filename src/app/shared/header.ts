@@ -13,8 +13,8 @@ import { RouterLink } from '@angular/router';
     </header>
   `,
   styles: `
-    :host { position: sticky; top: 0; z-index: 10; display: block; }
-    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px; padding: 12px var(--gutter); background: var(--white); border-bottom: 1px solid var(--line); }
+    :host { position: sticky; top: 0; z-index: 20; display: block; }
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px; padding: 12px var(--gutter); background: var(--white); border-bottom: 1px solid var(--line); box-shadow: 0 6px 16px -14px color-mix(in srgb, var(--primary) 45%, transparent); }
     a { display: inline-flex; }
     img { height: 40px; width: auto; }
   `,

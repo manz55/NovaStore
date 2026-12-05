@@ -43,14 +43,15 @@
         <a class="card" [routerLink]="['/producto', product.id]">
           <div class="media">
             <app-product-image [sources]="[product.thumbnail, product.images[0]]" [alt]="product.title" />
+            @if (product.discountPercentage >= 1) {
+              <span class="discount">-{{ product.discountPercentage | number:'1.0-0' }}%</span>
+            }
           </div>
           <div class="info">
             <h2>{{ product.title }}</h2>
             <p class="pricing">
               <span class="price">{{ product.price | currency:'USD' }}</span>
-              @if (product.discountPercentage >= 1) {
-                <span class="discount">-{{ product.discountPercentage | number:'1.0-0' }}%</span>
-              }
+              <span class="view" aria-hidden="true">Ver detalle</span>
             </p>
           </div>
         </a>
