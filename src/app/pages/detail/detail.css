@@ -1,0 +1,23 @@
+main { padding: 24px var(--gutter) 64px; }
+.layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 48px); align-items: start; padding: clamp(16px, 3vw, 32px); border: 1px solid var(--line); border-radius: 18px; background: var(--white); }
+.stage { aspect-ratio: 1; max-height: 70vh; width: 100%; border: 1px solid var(--line); border-radius: 14px; background: var(--white); }
+.thumbs { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.thumbs button { width: 76px; height: 76px; padding: 0; overflow: hidden; border: 2px solid var(--line); border-radius: 12px; background: var(--white); cursor: pointer; }
+.thumbs button.active { border-color: var(--secondary); }
+.thumbs app-product-image { margin: -8px; width: calc(100% + 16px); height: calc(100% + 16px); }
+.summary { display: grid; justify-items: start; gap: 18px; }
+.brand { font-size: .85rem; font-weight: 700; color: var(--primary); }
+h1 { font-size: clamp(1.5rem, 3vw, 2.25rem); }
+.pricing { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.pricing strong { font: 700 2.25rem var(--display); color: var(--primary); font-variant-numeric: tabular-nums; }
+.pricing s { font-variant-numeric: tabular-nums; opacity: .65; }
+.availability { padding-left: 12px; border-left: 4px solid var(--secondary); font-weight: 600; font-variant-numeric: tabular-nums; }
+.availability.low { border-left-color: var(--accent); }
+.back { margin-top: 8px; }
+.placeholder { min-height: 320px; border-radius: 14px; }
+.state a { color: var(--primary); font-weight: 700; }
+.state h1 { font-size: 1.25rem; }
+@media (max-width: 767px) {
+  .layout { grid-template-columns: minmax(0, 1fr); }
+  .back { justify-self: stretch; }
+}

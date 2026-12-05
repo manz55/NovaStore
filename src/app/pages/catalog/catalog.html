@@ -1,0 +1,73 @@
+<app-header>
+  <div class="search-area" role="search">
+    <label class="search">
+      <svg lucideSearch [size]="18" [strokeWidth]="2" aria-hidden="true"></svg>
+      <span class="visually-hidden">Buscar productos por nombre</span>
+      <input #box type="text" inputmode="search" enterkeyhint="search" autocomplete="off" placeholder="Buscar por nombre" [value]="query()" (input)="search(box.value)">
+      @if (query()) {
+        <button type="button" aria-label="Limpiar búsqueda" (click)="box.value = ''; search(''); box.focus()">
+          <svg lucideX [size]="18" [strokeWidth]="2" aria-hidden="true"></svg>
+        </button>
+      }
+    </label>
+    <p class="count" aria-live="polite">
+      @if (catalog.hasValue()) {
+        {{ products().length }} {{ products().length === 1 ? 'producto' : 'productos' }}
+      }
+    </p>
+  </div>
+</app-header>
+
+<main>
+  <h1 class="visually-hidden">Catálogo de productos</h1>
+
+  @if (catalog.isLoading()) {
+    <div class="grid" aria-label="Cargando productos">
+      @for (item of skeletons; track $index) {
+        <div class="skeleton">
+          <div class="media shimmer"></div>
+          <div class="line shimmer"></div>
+          <div class="line short shimmer"></div>
+        </div>
+      }
+    </div>
+  } @else if (catalog.error()) {
+    <div class="state" role="alert">
+      <h2>No pudimos cargar el catálogo</h2>
+      <p>Revisa tu conexión e inténtalo de nuevo.</p>
+      <button class="button" type="button" (click)="catalog.reload()">Reintentar</button>
+    </div>
+  } @else if (products().length) {
+    <div class="grid">
+      @for (product of visible(); track product.id) {
+        <a class="card" [routerLink]="['/producto', product.id]">
+          <div class="media">
+            <app-product-image [sources]="[product.thumbnail, product.images[0]]" [alt]="product.title" />
+          </div>
+          <div class="info">
+            <h2>{{ product.title }}</h2>
+            <p class="pricing">
+              <span class="price">{{ product.price | currency:'USD' }}</span>
+              @if (product.discountPercentage >= 1) {
+                <span class="discount">-{{ product.discountPercentage | number:'1.0-0' }}%</span>
+              }
+            </p>
+          </div>
+        </a>
+      }
+    </div>
+    @if (pageCount() > 1) {
+      <nav class="pager" aria-label="Paginación">
+        <button type="button" [disabled]="page() === 1" (click)="goToPage(page() - 1)">Anterior</button>
+        <span>Página {{ page() }} de {{ pageCount() }}</span>
+        <button type="button" [disabled]="page() === pageCount()" (click)="goToPage(page() + 1)">Siguiente</button>
+      </nav>
+    }
+  } @else {
+    <div class="state">
+      <h2>No encontramos productos con ese nombre</h2>
+      <p>No hay coincidencias para “{{ query() }}”. Revisa la escritura o prueba con otra palabra.</p>
+      <button class="button" type="button" (click)="search('')">Ver todo el catálogo</button>
+    </div>
+  }
+</main>

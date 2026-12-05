@@ -1,0 +1,50 @@
+<app-header />
+
+<main>
+  @if (product.isLoading()) {
+    <div class="layout" aria-label="Cargando producto">
+      <div class="stage shimmer"></div>
+      <div class="placeholder shimmer"></div>
+    </div>
+  } @else if (product.hasValue()) {
+    @let item = product.value();
+    <article class="layout">
+      <div class="gallery">
+        <div class="stage">
+          <app-product-image [sources]="[selectedImage(), item.thumbnail]" [alt]="item.title" [eager]="true" />
+        </div>
+        @if (item.images.length > 1) {
+          <div class="thumbs">
+            @for (image of item.images; track image) {
+              <button type="button" [class.active]="image === selectedImage()" [attr.aria-label]="'Ver imagen ' + ($index + 1)" [attr.aria-pressed]="image === selectedImage()" (click)="selectedImage.set(image)">
+                <app-product-image [sources]="[image]" />
+              </button>
+            }
+          </div>
+        }
+      </div>
+
+      <div class="summary">
+        @if (item.brand) { <p class="brand">{{ item.brand }}</p> }
+        <h1>{{ item.title }}</h1>
+        <div class="pricing">
+          <strong>{{ item.price | currency:'USD' }}</strong>
+          @if (item.discountPercentage >= 1) {
+            <s><span class="visually-hidden">Precio anterior</span> {{ originalPrice() | currency:'USD' }}</s>
+            <span class="discount">-{{ item.discountPercentage | number:'1.0-0' }}%</span>
+          }
+        </div>
+        <p class="availability" [class.low]="availability().low">{{ availability().label }}</p>
+        <p [attr.lang]="item.translated ? null : 'en'">{{ item.description }}</p>
+        <a class="button back" routerLink="/" (click)="goBack($event)">Volver al catálogo</a>
+      </div>
+    </article>
+  } @else {
+    <div class="state" role="alert">
+      <h1>No encontramos este producto</h1>
+      <p>Puede que ya no exista o que la conexión haya fallado.</p>
+      <button class="button" type="button" (click)="product.reload()">Reintentar</button>
+      <a routerLink="/">Volver al catálogo</a>
+    </div>
+  }
+</main>

@@ -1,0 +1,778 @@
+{
+  "1": {
+    "title": "Máscara de pestañas Essence Lash Princess",
+    "description": "Máscara de pestañas muy popular que aporta volumen y longitud. Consigue unas pestañas llamativas con una fórmula duradera y libre de crueldad animal."
+  },
+  "2": {
+    "title": "Paleta de sombras con espejo",
+    "description": "Paleta con una amplia variedad de tonos para crear maquillajes de ojos llamativos. Incluye espejo integrado para maquillarte en cualquier lugar."
+  },
+  "3": {
+    "title": "Polvo fijador en bote",
+    "description": "Polvo fijador de molienda fina que sella el maquillaje y controla el brillo. Su fórmula ligera y translúcida deja un acabado suave y mate."
+  },
+  "4": {
+    "title": "Labial rojo",
+    "description": "Un clásico atrevido para dar color a tus labios. Su fórmula cremosa y muy pigmentada ofrece un acabado intenso y duradero."
+  },
+  "5": {
+    "title": "Esmalte de uñas rojo",
+    "description": "Rojo intenso y brillante para uñas impecables. Su fórmula de secado rápido logra un acabado de salón en casa."
+  },
+  "6": {
+    "title": "Perfume Calvin Klein CK One",
+    "description": "Fragancia unisex clásica de Calvin Klein, conocida por su aroma fresco y limpio. Versátil para el uso diario."
+  },
+  "7": {
+    "title": "Perfume Chanel Coco Noir",
+    "description": "Fragancia elegante y misteriosa de Chanel, con notas de toronja, rosa y sándalo. Ideal para la noche."
+  },
+  "8": {
+    "title": "Perfume Dior J'adore",
+    "description": "Fragancia floral de lujo de Dior, con una mezcla de ylang-ylang, rosa y jazmín que transmite feminidad y sofisticación."
+  },
+  "9": {
+    "title": "Perfume Dolce Shine de Dolce & Gabbana",
+    "description": "Fragancia alegre y frutal con notas de mango, jazmín y maderas claras. Un aroma juvenil y vibrante."
+  },
+  "10": {
+    "title": "Perfume Gucci Bloom",
+    "description": "Fragancia floral y envolvente de Gucci, con notas de nardo, jazmín y madreselva de Rangún. Moderna y romántica."
+  },
+  "11": {
+    "title": "Cama Annibale Colombo",
+    "description": "Cama elegante y de lujo, fabricada con materiales de alta calidad para un dormitorio cómodo y con estilo."
+  },
+  "12": {
+    "title": "Sofá Annibale Colombo",
+    "description": "Sofá sofisticado y cómodo, con un diseño cuidado y tapizado de primera calidad para tu sala."
+  },
+  "13": {
+    "title": "Mesa de noche en cerezo africano",
+    "description": "Mesa de noche funcional y con estilo que ofrece espacio de almacenamiento y un toque de elegancia a tu dormitorio."
+  },
+  "14": {
+    "title": "Silla ejecutiva de conferencia Knoll Saarinen",
+    "description": "Silla moderna y ergonómica de diseño atemporal, ideal para oficinas o salas de reuniones."
+  },
+  "15": {
+    "title": "Lavamanos de madera con espejo",
+    "description": "Conjunto original para el baño con mueble de madera para el lavamanos y espejo a juego."
+  },
+  "16": {
+    "title": "Manzana",
+    "description": "Manzanas frescas y crujientes, perfectas para merendar o para usar en distintas recetas."
+  },
+  "17": {
+    "title": "Filete de res",
+    "description": "Carne de res de alta calidad, ideal para asar o cocinar al término que prefieras."
+  },
+  "18": {
+    "title": "Comida para gato",
+    "description": "Alimento nutritivo formulado para cubrir las necesidades de tu gato."
+  },
+  "19": {
+    "title": "Carne de pollo",
+    "description": "Pollo fresco y tierno, apto para todo tipo de preparaciones."
+  },
+  "20": {
+    "title": "Aceite de cocina",
+    "description": "Aceite versátil para freír, saltear y muchos otros usos en la cocina."
+  },
+  "21": {
+    "title": "Pepino",
+    "description": "Pepinos crujientes y refrescantes, ideales para ensaladas, meriendas o como acompañamiento."
+  },
+  "22": {
+    "title": "Comida para perro",
+    "description": "Alimento especialmente formulado para aportar los nutrientes esenciales a tu perro."
+  },
+  "23": {
+    "title": "Huevos",
+    "description": "Huevos frescos, un ingrediente versátil para hornear, cocinar o desayunar."
+  },
+  "24": {
+    "title": "Filete de pescado",
+    "description": "Pescado de calidad, ideal para asar, hornear o sellar en sartén."
+  },
+  "25": {
+    "title": "Pimiento verde",
+    "description": "Pimiento verde fresco, perfecto para dar color y sabor a tus platos."
+  },
+  "26": {
+    "title": "Chile verde",
+    "description": "Chile verde picante, ideal para dar carácter a tus recetas favoritas."
+  },
+  "27": {
+    "title": "Frasco de miel",
+    "description": "Miel pura y natural en un práctico frasco, perfecta para endulzar bebidas o bañar tus comidas."
+  },
+  "28": {
+    "title": "Helado",
+    "description": "Helado cremoso y delicioso, disponible en varios sabores."
+  },
+  "29": {
+    "title": "Jugo",
+    "description": "Jugo de fruta refrescante, lleno de vitaminas e ideal para hidratarse."
+  },
+  "30": {
+    "title": "Kiwi",
+    "description": "Kiwi rico en nutrientes, perfecto para merendar o dar un toque tropical a tus platos."
+  },
+  "31": {
+    "title": "Limón",
+    "description": "Limones ácidos y aromáticos, útiles para cocinar, hornear o preparar bebidas refrescantes."
+  },
+  "32": {
+    "title": "Leche",
+    "description": "Leche fresca y nutritiva, básica para recetas y para el consumo diario."
+  },
+  "33": {
+    "title": "Moras de morera",
+    "description": "Moras dulces y jugosas, perfectas para merendar o añadir a postres y cereales."
+  },
+  "34": {
+    "title": "Café Nescafé",
+    "description": "Café de calidad de Nescafé, disponible en varias mezclas para una taza intensa y agradable."
+  },
+  "35": {
+    "title": "Papas",
+    "description": "Papas versátiles, excelentes para hornear, hacer puré o servir como guarnición."
+  },
+  "36": {
+    "title": "Proteína en polvo",
+    "description": "Proteína en polvo ideal para complementar tu alimentación con proteínas esenciales."
+  },
+  "37": {
+    "title": "Cebolla morada",
+    "description": "Cebollas moradas aromáticas y sabrosas, perfectas para dar profundidad a tus platos salados."
+  },
+  "38": {
+    "title": "Arroz",
+    "description": "Arroz de alta calidad, básico en muchas cocinas y base de numerosos platos."
+  },
+  "39": {
+    "title": "Refrescos",
+    "description": "Surtido de refrescos de varios sabores."
+  },
+  "40": {
+    "title": "Fresa",
+    "description": "Fresas dulces y jugosas, ideales para merendar, hacer postres o licuados."
+  },
+  "41": {
+    "title": "Caja de pañuelos de papel",
+    "description": "Práctica caja de pañuelos suaves y absorbentes para el uso diario."
+  },
+  "42": {
+    "title": "Agua",
+    "description": "Agua embotellada pura y refrescante, esencial para mantenerte hidratado durante el día."
+  },
+  "43": {
+    "title": "Columpio decorativo",
+    "description": "Adorno encantador con detalles cuidados que aporta elegancia y fantasía a cualquier habitación."
+  },
+  "44": {
+    "title": "Portarretratos árbol genealógico",
+    "description": "Forma emotiva y con estilo de exhibir recuerdos familiares, con varios espacios para fotos."
+  },
+  "45": {
+    "title": "Planta decorativa artificial",
+    "description": "Planta artificial que lleva un toque de naturaleza a tu hogar sin necesidad de cuidados."
+  },
+  "46": {
+    "title": "Maceta",
+    "description": "Maceta de diseño estilizado que da un toque moderno a tus plantas en interior o exterior."
+  },
+  "47": {
+    "title": "Lámpara de mesa",
+    "description": "Solución de iluminación funcional y decorativa, de diseño moderno, para luz ambiental o de trabajo."
+  },
+  "48": {
+    "title": "Espátula de bambú",
+    "description": "Utensilio versátil de bambú ecológico, ideal para voltear, revolver y servir."
+  },
+  "49": {
+    "title": "Vaso de aluminio negro",
+    "description": "Vaso resistente y con estilo para bebidas frías y calientes, con un acabado negro moderno."
+  },
+  "50": {
+    "title": "Batidor de globo negro",
+    "description": "Utensilio esencial para batir ingredientes, con mango ergonómico y diseño práctico."
+  },
+  "51": {
+    "title": "Licuadora en caja",
+    "description": "Licuadora compacta y potente, perfecta para licuados, batidos y más."
+  },
+  "52": {
+    "title": "Wok de acero al carbono",
+    "description": "Sartén versátil para saltear y freír. Su construcción resistente distribuye el calor de manera uniforme."
+  },
+  "53": {
+    "title": "Tabla para picar",
+    "description": "Accesorio básico de cocina, de material resistente, que ofrece una superficie segura e higiénica para cortar."
+  },
+  "54": {
+    "title": "Exprimidor de cítricos amarillo",
+    "description": "Herramienta práctica para extraer jugo de cítricos, con un color alegre para tu cocina."
+  },
+  "55": {
+    "title": "Cortador de huevo",
+    "description": "Corta huevos cocidos en rodajas parejas, ideal para ensaladas y sándwiches."
+  },
+  "56": {
+    "title": "Estufa eléctrica",
+    "description": "Solución portátil y eficiente para cocinar, ideal para cocinas pequeñas o como hornilla adicional."
+  },
+  "57": {
+    "title": "Colador de malla fina",
+    "description": "Útil para colar líquidos y tamizar ingredientes secos con un filtrado eficiente."
+  },
+  "58": {
+    "title": "Tenedor",
+    "description": "Cubierto clásico, resistente y ergonómico, fiable para el uso diario."
+  },
+  "59": {
+    "title": "Vaso de vidrio",
+    "description": "Vaso elegante y versátil, cuyo vidrio transparente deja apreciar el color de tus bebidas."
+  },
+  "60": {
+    "title": "Rallador negro",
+    "description": "Rallador práctico para queso, verduras y más, con cuchillas afiladas y diseño estilizado."
+  },
+  "61": {
+    "title": "Batidora de mano",
+    "description": "Electrodoméstico versátil para licuar, hacer purés y mezclar, compacto y con un motor potente."
+  },
+  "62": {
+    "title": "Cubeta para hielo",
+    "description": "Accesorio práctico para hacer cubos de hielo y mantener frías tus bebidas."
+  },
+  "63": {
+    "title": "Tamiz de cocina",
+    "description": "Herramienta para tamizar y colar ingredientes secos y húmedos, con resultados suaves al cocinar y hornear."
+  },
+  "64": {
+    "title": "Cuchillo",
+    "description": "Herramienta esencial para picar y rebanar, con hoja afilada y mango ergonómico."
+  },
+  "65": {
+    "title": "Lonchera",
+    "description": "Recipiente práctico y portátil con compartimentos para llevar tus comidas."
+  },
+  "66": {
+    "title": "Horno microondas",
+    "description": "Electrodoméstico para cocinar, calentar y descongelar con rapidez. Su tamaño compacto se adapta a distintas cocinas."
+  },
+  "67": {
+    "title": "Soporte para tazas",
+    "description": "Solución que ahorra espacio y mantiene tus tazas ordenadas y a la mano."
+  },
+  "68": {
+    "title": "Sartén",
+    "description": "Sartén esencial para freír y saltear, con recubrimiento antiadherente que facilita la limpieza."
+  },
+  "69": {
+    "title": "Plato",
+    "description": "Pieza clásica de vajilla, resistente y con estilo, para el día a día u ocasiones especiales."
+  },
+  "70": {
+    "title": "Pinzas rojas",
+    "description": "Pinzas de cocina versátiles para preparar y servir, con un color que alegra tus utensilios."
+  },
+  "71": {
+    "title": "Olla plateada con tapa de vidrio",
+    "description": "Olla funcional para hervir y cocinar a fuego lento. La tapa de vidrio permite vigilar la cocción."
+  },
+  "72": {
+    "title": "Espátula ranurada",
+    "description": "Utensilio para voltear alimentos. Sus ranuras dejan escurrir el exceso de líquido al freír o saltear."
+  },
+  "73": {
+    "title": "Especiero",
+    "description": "Organizador práctico para tener especias y condimentos ordenados y a la mano."
+  },
+  "74": {
+    "title": "Cuchara",
+    "description": "Utensilio versátil, ergonómico y resistente para revolver, servir y probar."
+  },
+  "75": {
+    "title": "Bandeja",
+    "description": "Pieza funcional y decorativa para servir aperitivos o bebidas a tus invitados."
+  },
+  "76": {
+    "title": "Rodillo de madera",
+    "description": "Herramienta clásica para estirar masa, con superficie lisa y mangos firmes para un grosor uniforme."
+  },
+  "77": {
+    "title": "Pelador amarillo",
+    "description": "Pela frutas y verduras con facilidad y aporta un color alegre a tu cocina."
+  },
+  "78": {
+    "title": "Apple MacBook Pro 14 pulgadas gris espacial",
+    "description": "Laptop potente y estilizada con el chip M1 Pro de Apple, alto rendimiento y una pantalla Retina espectacular."
+  },
+  "79": {
+    "title": "Laptop Asus Zenbook Pro de doble pantalla",
+    "description": "Equipo de alto rendimiento con dos pantallas que aporta productividad y versatilidad a profesionales creativos."
+  },
+  "80": {
+    "title": "Huawei MateBook X Pro",
+    "description": "Laptop delgada y elegante con pantalla táctil de alta resolución para quienes trabajan en movimiento."
+  },
+  "81": {
+    "title": "Lenovo Yoga 920",
+    "description": "Laptop convertible 2 en 1 con bisagra flexible que permite usarla como computadora o como tablet."
+  },
+  "82": {
+    "title": "Laptop DELL XPS 13 9300",
+    "description": "Equipo compacto y potente con pantalla InfinityEdge casi sin bordes y alto rendimiento."
+  },
+  "83": {
+    "title": "Camisa de cuadros azul y negro",
+    "description": "Camisa cómoda para hombre con cuadros clásicos y tela de calidad, apta para ocasiones casuales y semiformales."
+  },
+  "84": {
+    "title": "Playera Gigabyte Aorus para hombre",
+    "description": "Playera casual para aficionados a los videojuegos, con el logotipo Aorus y un diseño estilizado."
+  },
+  "85": {
+    "title": "Camisa a cuadros para hombre",
+    "description": "Camisa atemporal y versátil, de ajuste cómodo y estilo casual, básica en el guardarropa."
+  },
+  "86": {
+    "title": "Camisa de manga corta para hombre",
+    "description": "Opción fresca para días calurosos, cómoda y con un aire relajado pero cuidado."
+  },
+  "87": {
+    "title": "Camisa de cuadros para hombre",
+    "description": "Camisa clásica y versátil que aporta un toque pulcro a tu guardarropa."
+  },
+  "88": {
+    "title": "Tenis Nike Air Jordan 1 rojo y negro",
+    "description": "Icónico calzado de básquetbol, reconocido por su estilo y alto desempeño."
+  },
+  "89": {
+    "title": "Tacos de béisbol Nike",
+    "description": "Diseñados para máxima tracción y rendimiento en el campo, con estabilidad y soporte en partidos y prácticas."
+  },
+  "90": {
+    "title": "Tenis Puma Future Rider",
+    "description": "Mezcla de estilo retro y comodidad moderna, ideales para el uso casual diario."
+  },
+  "91": {
+    "title": "Tenis deportivos blanco hueso y rojo",
+    "description": "Calzado que combina estilo y funcionalidad, con una combinación de color enérgica."
+  },
+  "92": {
+    "title": "Tenis deportivos blanco hueso y rojo, edición alterna",
+    "description": "Otra variante con diseño propio que ofrece estilo y comodidad para ocasiones casuales."
+  },
+  "93": {
+    "title": "Reloj con correa de cuero café",
+    "description": "Reloj de diseño clásico con correa de cuero genuino y carátula estilizada."
+  },
+  "94": {
+    "title": "Reloj Longines Master Collection",
+    "description": "Reloj elegante y refinado, reconocido por su precisión y manufactura. Un símbolo de lujo atemporal."
+  },
+  "95": {
+    "title": "Reloj Rolex Cellini Date carátula negra",
+    "description": "Reloj clásico y prestigioso con carátula negra y fechador, que refleja la tradición de Rolex."
+  },
+  "96": {
+    "title": "Reloj Rolex Cellini Moonphase",
+    "description": "Obra maestra de relojería con indicador de fases lunares y un diseño exquisito."
+  },
+  "97": {
+    "title": "Reloj Rolex Datejust",
+    "description": "Reloj icónico y versátil con ventana de fecha, reconocido por su diseño atemporal y fiabilidad."
+  },
+  "98": {
+    "title": "Reloj Rolex Submariner",
+    "description": "Legendario reloj de buceo, conocido por su durabilidad y resistencia al agua."
+  },
+  "99": {
+    "title": "Bocina Amazon Echo Plus",
+    "description": "Bocina inteligente con control por voz de Alexa, sonido de calidad y función de centro para el hogar inteligente."
+  },
+  "100": {
+    "title": "Audífonos Apple AirPods",
+    "description": "Audio inalámbrico sencillo, con emparejamiento fácil, buen sonido e integración con Siri."
+  },
+  "101": {
+    "title": "Audífonos Apple AirPods Max plateados",
+    "description": "Audífonos de diadema premium con audio de alta fidelidad, ecualización adaptativa y cancelación activa de ruido."
+  },
+  "102": {
+    "title": "Cargador inalámbrico Apple AirPower",
+    "description": "Carga sin cables tus dispositivos Apple compatibles con solo colocarlos sobre la base."
+  },
+  "103": {
+    "title": "Bocina Apple HomePod Mini gris espacial",
+    "description": "Bocina inteligente compacta con gran sonido e integración con el ecosistema Apple."
+  },
+  "104": {
+    "title": "Cargador para iPhone de Apple",
+    "description": "Cargador de alta calidad para una carga rápida y eficiente de tu iPhone."
+  },
+  "105": {
+    "title": "Batería Apple MagSafe",
+    "description": "Batería portátil que se adhiere magnéticamente a los iPhone compatibles con MagSafe para darte más autonomía."
+  },
+  "106": {
+    "title": "Apple Watch Series 4 dorado",
+    "description": "Reloj inteligente con medición de ritmo cardíaco, seguimiento de actividad y pantalla Retina."
+  },
+  "107": {
+    "title": "Audífonos inalámbricos Beats Flex",
+    "description": "Audífonos cómodos con auriculares magnéticos y hasta 12 horas de batería."
+  },
+  "108": {
+    "title": "Funda de silicona con MagSafe para iPhone 12, ciruela",
+    "description": "Funda protectora para iPhone 12 con tecnología MagSafe para fijar accesorios fácilmente."
+  },
+  "109": {
+    "title": "Monopié",
+    "description": "Accesorio de cámara estable y ajustable para autorretratos, fotos de grupo y videos."
+  },
+  "110": {
+    "title": "Aro de luz para selfies con iPhone",
+    "description": "Luz LED portátil y ajustable que mejora tus selfies y videollamadas."
+  },
+  "111": {
+    "title": "Palo para selfies monopié",
+    "description": "Dispositivo extensible y plegable para selfies y fotos de grupo, compatible con teléfonos y cámaras."
+  },
+  "112": {
+    "title": "Pedestal para cámara de estudio de televisión",
+    "description": "Sistema de soporte profesional para movimientos de cámara suaves y precisos en estudio."
+  },
+  "113": {
+    "title": "Motocicleta genérica",
+    "description": "Motocicleta versátil y confiable, con un diseño equilibrado para un manejo cómodo y eficiente."
+  },
+  "114": {
+    "title": "Motocicleta Kawasaki Z800",
+    "description": "Deportiva potente y ágil, de diseño llamativo y funciones avanzadas."
+  },
+  "115": {
+    "title": "Motocicleta MotoGP CI.H1",
+    "description": "Motocicleta de alto rendimiento inspirada en la tecnología de competición MotoGP."
+  },
+  "116": {
+    "title": "Motoneta",
+    "description": "Vehículo práctico y de bajo consumo para la ciudad, fácil de abordar y maniobrar."
+  },
+  "117": {
+    "title": "Motocicleta deportiva",
+    "description": "Diseñada para velocidad y agilidad, con perfil aerodinámico para una conducción dinámica."
+  },
+  "118": {
+    "title": "Jabón de manos Attitude Super Leaves",
+    "description": "Jabón de manos natural y nutritivo que limpia e hidrata, dejando una sensación fresca y suave."
+  },
+  "119": {
+    "title": "Gel de ducha Olay Ultra Moisture con manteca de karité",
+    "description": "Gel de ducha que hidrata y nutre la piel, con espuma abundante y acabado sedoso."
+  },
+  "120": {
+    "title": "Loción Vaseline Men para cuerpo y rostro",
+    "description": "Loción formulada para la piel masculina, de rápida absorción e hidratación duradera."
+  },
+  "121": {
+    "title": "iPhone 5s",
+    "description": "Teléfono clásico de diseño compacto. Aunque es un modelo anterior, sigue ofreciendo una experiencia confiable."
+  },
+  "122": {
+    "title": "iPhone 6",
+    "description": "Teléfono estilizado con pantalla más grande y mejor rendimiento, muy popular en su momento."
+  },
+  "123": {
+    "title": "iPhone 13 Pro",
+    "description": "Teléfono de vanguardia con un potente sistema de cámaras, chip de alto rendimiento y pantalla espectacular."
+  },
+  "124": {
+    "title": "iPhone X",
+    "description": "Teléfono insignia con pantalla OLED sin marcos, reconocimiento facial Face ID y gran rendimiento."
+  },
+  "125": {
+    "title": "Oppo A57",
+    "description": "Teléfono de gama media con diseño estilizado y buen equilibrio entre rendimiento y precio."
+  },
+  "126": {
+    "title": "Oppo F19 Pro Plus",
+    "description": "Teléfono completo enfocado en la fotografía, con funciones avanzadas y desempeño potente."
+  },
+  "127": {
+    "title": "Oppo K1",
+    "description": "Teléfono de diseño atractivo y rendimiento confiable para distintos tipos de usuario."
+  },
+  "128": {
+    "title": "Realme C35",
+    "description": "Teléfono económico con las funciones esenciales para el día a día y un uso sencillo."
+  },
+  "129": {
+    "title": "Realme X",
+    "description": "Teléfono de gama media con diseño estilizado, gran pantalla y buenas cámaras."
+  },
+  "130": {
+    "title": "Realme XT",
+    "description": "Teléfono enfocado en la cámara, con sensores avanzados para fotos y videos de alta calidad."
+  },
+  "131": {
+    "title": "Samsung Galaxy S7",
+    "description": "Teléfono insignia con diseño estilizado, pantalla de alta resolución y cámara potente."
+  },
+  "132": {
+    "title": "Samsung Galaxy S8",
+    "description": "Teléfono premium con pantalla Infinity Display, cámara avanzada y tecnología de punta."
+  },
+  "133": {
+    "title": "Samsung Galaxy S10",
+    "description": "Equipo insignia con pantalla AMOLED dinámica, sistema de cámaras versátil y gran potencia."
+  },
+  "134": {
+    "title": "Vivo S1",
+    "description": "Teléfono de gama media que combina diseño y rendimiento, con pantalla vibrante y buena cámara."
+  },
+  "135": {
+    "title": "Vivo V9",
+    "description": "Teléfono de diseño estilizado orientado a selfies, con pantalla con muesca y doble cámara."
+  },
+  "136": {
+    "title": "Vivo X21",
+    "description": "Teléfono premium con lector de huella en pantalla, alta resolución y cámaras avanzadas."
+  },
+  "137": {
+    "title": "Balón de fútbol americano",
+    "description": "Balón clásico diseñado para lanzar y atrapar, pieza esencial de este deporte."
+  },
+  "138": {
+    "title": "Pelota de béisbol",
+    "description": "Pelota estándar con cubierta de cuero resistente, para lanzar, batear y fildear."
+  },
+  "139": {
+    "title": "Guante de béisbol",
+    "description": "Guante protector que ayuda a atrapar la pelota con comodidad y control."
+  },
+  "140": {
+    "title": "Balón de básquetbol",
+    "description": "Balón estándar para driblar, tirar y pasar, apto para interior y exterior."
+  },
+  "141": {
+    "title": "Aro de básquetbol",
+    "description": "Aro resistente con red que se monta en el tablero para encestar."
+  },
+  "142": {
+    "title": "Pelota de críquet",
+    "description": "Pelota dura de cuero cuya costura influye en la dinámica del juego."
+  },
+  "143": {
+    "title": "Bate de críquet",
+    "description": "Pieza esencial para golpear la pelota, hecha de madera y disponible en varios diseños."
+  },
+  "144": {
+    "title": "Casco de críquet",
+    "description": "Protección para la cabeza frente a lanzamientos rápidos y rebotes."
+  },
+  "145": {
+    "title": "Wicket de críquet",
+    "description": "Conjunto de tres estacas y dos travesaños que el bateador debe proteger mientras anota."
+  },
+  "146": {
+    "title": "Volante de plumas",
+    "description": "Volante de bádminton con plumas naturales, estable y preciso en juego rápido."
+  },
+  "147": {
+    "title": "Balón de fútbol",
+    "description": "Balón estándar de fútbol, diseñado para patear y hacer pases."
+  },
+  "148": {
+    "title": "Pelota de golf",
+    "description": "Pelota pequeña con hoyuelos que mejoran la sustentación y la distancia al golpearla."
+  },
+  "149": {
+    "title": "Palo de golf de hierro",
+    "description": "Palo con cabeza metálica sólida para golpes de aproximación y otras jugadas."
+  },
+  "150": {
+    "title": "Bate de béisbol metálico",
+    "description": "Bate resistente y ligero de aleación metálica para partidos y práctica de bateo."
+  },
+  "151": {
+    "title": "Pelota de tenis",
+    "description": "Pelota estándar para partidos y entrenamientos de tenis."
+  },
+  "152": {
+    "title": "Raqueta de tenis",
+    "description": "Equipo esencial con marco, cuerdas y empuñadura para golpear la pelota."
+  },
+  "153": {
+    "title": "Balón de voleibol",
+    "description": "Balón estándar para recibir, colocar y rematar sobre la red."
+  },
+  "154": {
+    "title": "Lentes de sol negros",
+    "description": "Clásicos y con estilo, de armazón negro y cristales tintados con protección UV."
+  },
+  "155": {
+    "title": "Lentes de sol clásicos",
+    "description": "Diseño atemporal de armazón neutro y protección UV, versátil para distintas ocasiones."
+  },
+  "156": {
+    "title": "Lentes verde y negro",
+    "description": "Combinación atrevida de verde y negro que aporta color a tu colección."
+  },
+  "157": {
+    "title": "Lentes de fiesta",
+    "description": "Diseñados para dar un toque divertido a tu atuendo en celebraciones."
+  },
+  "158": {
+    "title": "Lentes de sol",
+    "description": "Diseño sencillo y funcional con protección UV esencial y estilo atemporal."
+  },
+  "159": {
+    "title": "iPad Mini 2021 blanco estelar",
+    "description": "Tablet compacta y potente de Apple, con pantalla Retina, chip serie A y diseño estilizado."
+  },
+  "160": {
+    "title": "Samsung Galaxy Tab S8 Plus gris",
+    "description": "Tablet Android de alto rendimiento con gran pantalla AMOLED, procesador potente y compatibilidad con S Pen."
+  },
+  "161": {
+    "title": "Samsung Galaxy Tab blanca",
+    "description": "Tablet Android versátil con pantalla vibrante y batería de larga duración."
+  },
+  "162": {
+    "title": "Vestido azul",
+    "description": "Vestido encantador de azul intenso y corte cómodo que aporta elegancia a tu guardarropa."
+  },
+  "163": {
+    "title": "Vestido de verano para niña",
+    "description": "Vestido fresco y ligero con estampados alegres, perfecto para el calor."
+  },
+  "164": {
+    "title": "Vestido gris",
+    "description": "Opción versátil y elegante en gris neutro, para looks formales o informales."
+  },
+  "165": {
+    "title": "Vestido corto",
+    "description": "Vestido juvenil y moderno que combina estilo y comodidad para salidas u ocasiones especiales."
+  },
+  "166": {
+    "title": "Vestido de tartán",
+    "description": "Clásico estampado escocés que aporta un toque atemporal, ideal para otoño e invierno."
+  },
+  "167": {
+    "title": "Sedán 300 Touring",
+    "description": "Sedán cómodo y con estilo, conocido por sus acabados de lujo y manejo suave."
+  },
+  "168": {
+    "title": "Charger SXT RWD",
+    "description": "Sedán deportivo de tracción trasera que combina potencia y practicidad."
+  },
+  "169": {
+    "title": "Dodge Hornet GT Plus",
+    "description": "Hatchback compacto y ágil, ideal para la ciudad con un toque deportivo."
+  },
+  "170": {
+    "title": "Durango SXT RWD",
+    "description": "Camioneta SUV amplia y versátil, con buen desempeño y funciones para la familia."
+  },
+  "171": {
+    "title": "Pacifica Touring",
+    "description": "Minivan bien equipada que ofrece comodidad en los viajes familiares."
+  },
+  "172": {
+    "title": "Bolso azul para mujer",
+    "description": "Bolso amplio de azul intenso con varios compartimentos para el uso diario."
+  },
+  "173": {
+    "title": "Bolso de cuero Heshe para mujer",
+    "description": "Bolso de cuero de alta calidad, diseño atemporal y fabricación resistente."
+  },
+  "174": {
+    "title": "Bolso Prada para mujer",
+    "description": "Bolso de diseñador que transmite elegancia y lujo, con el logotipo de Prada."
+  },
+  "175": {
+    "title": "Mochila blanca de cuero sintético",
+    "description": "Mochila moderna y práctica, de diseño blanco y amplio espacio."
+  },
+  "176": {
+    "title": "Bolso negro para mujer",
+    "description": "Accesorio clásico y versátil que combina con distintos atuendos."
+  },
+  "177": {
+    "title": "Vestido de gala negro",
+    "description": "Vestido de noche elegante y atemporal, ideal para eventos formales."
+  },
+  "178": {
+    "title": "Corsé de cuero con falda",
+    "description": "Conjunto atrevido de corsé y falda a juego que destaca en cualquier evento."
+  },
+  "179": {
+    "title": "Corsé con falda negra",
+    "description": "Conjunto elegante y versátil de corsé y falda negra clásica."
+  },
+  "180": {
+    "title": "Vestido estampado de arvejas",
+    "description": "Vestido cómodo con estampado divertido, ideal para el uso diario."
+  },
+  "181": {
+    "title": "Traje Marni rojo y negro",
+    "description": "Conjunto sofisticado en rojo y negro, de diseño moderno y seguro."
+  },
+  "182": {
+    "title": "Arete de cristal verde",
+    "description": "Accesorio brillante con cristal verde que aporta elegancia en ocasiones especiales."
+  },
+  "183": {
+    "title": "Arete ovalado verde",
+    "description": "Accesorio versátil de forma ovalada y diseño contemporáneo."
+  },
+  "184": {
+    "title": "Arete tropical",
+    "description": "Accesorio divertido y colorido que da un toque veraniego a tu look."
+  },
+  "185": {
+    "title": "Pantufla negra y café",
+    "description": "Calzado cómodo y con estilo para el descanso, en negro y café."
+  },
+  "186": {
+    "title": "Zapatos de tacón Calvin Klein",
+    "description": "Zapatos elegantes de materiales de calidad, pensados para ocasiones formales."
+  },
+  "187": {
+    "title": "Zapatos dorados para mujer",
+    "description": "Opción glamurosa en tono dorado para ocasiones especiales."
+  },
+  "188": {
+    "title": "Zapatos Pampi",
+    "description": "Calzado cómodo y versátil para el uso diario, con un aire relajado."
+  },
+  "189": {
+    "title": "Zapatos rojos",
+    "description": "Zapatos de rojo intenso que dan color y estilo a fiestas o salidas casuales."
+  },
+  "190": {
+    "title": "Reloj IWC Ingenieur Automatic de acero",
+    "description": "Reloj resistente y sofisticado con caja de acero inoxidable y movimiento automático."
+  },
+  "191": {
+    "title": "Reloj Rolex Cellini Moonphase, edición alterna",
+    "description": "Pieza de alta relojería con indicador de fases lunares que refleja la elegancia de Rolex."
+  },
+  "192": {
+    "title": "Reloj Rolex Datejust para mujer",
+    "description": "Reloj icónico con fechador y diseño atemporal que une elegancia y funcionalidad."
+  },
+  "193": {
+    "title": "Reloj dorado para mujer",
+    "description": "Accesorio de lujo con caja bañada en oro y diseño elegante."
+  },
+  "194": {
+    "title": "Reloj de pulsera para mujer",
+    "description": "Reloj versátil para el día a día, de correa cómoda y diseño sencillo y elegante."
+  }
+}
